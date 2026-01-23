@@ -1,8 +1,8 @@
 import React from 'react';
 
 const mentor = { 
-  name: 'James Patel', 
-  designation: 'Lead Orderflow Strategist', 
+  name: 'Mr. ASHIQ', 
+  designation: 'Marketprofile & Orderflow Expert', 
   description: 'With over a decade on institutional trading desks, James specializes in decoding order flow imbalances and high-frequency execution patterns. He has mentored over 500 traders in the futures markets and is currently a senior consultant for top-tier prop trading firms.',
   img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop' 
 };
