@@ -23,7 +23,7 @@ export const Stats: React.FC = () => {
         <div className="glass-card p-6 rounded-3xl max-w-sm border-white/10">
           <h4 className="font-bold mb-3">Flexible learning</h4>
           <p className="text-sm text-gray-400 leading-relaxed">
-            Access Apex Trading Academy materials anytime, anywhere on any device. Start your journey today.
+            Access JBIS Trading Academy materials anytime, anywhere on any device. Start your journey today.
           </p>
         </div>
       </div>
