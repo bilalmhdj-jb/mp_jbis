@@ -27,7 +27,7 @@ export const VideoTestimonials: React.FC = () => {
     <section className="py-24 max-w-7xl mx-auto px-6">
       <div className="text-center mb-16">
         <h2 className="text-red-500 font-bold uppercase tracking-[0.2em] mb-4">Success Stories</h2>
-        <h3 className="text-4xl md:text-5xl font-extrabold mb-6 tracking-tight">Video Proof of the Apex Edge</h3>
+        <h3 className="text-4xl md:text-5xl font-extrabold mb-6 tracking-tight">Video Proof of the JBIS Edge</h3>
         <p className="text-gray-400 max-w-2xl mx-auto">Hear directly from our students who transformed their trading journey using Market Profile and Orderflow.</p>
       </div>
 
