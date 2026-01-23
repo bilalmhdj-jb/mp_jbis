@@ -18,7 +18,7 @@ export const AISearch: React.FC = () => {
       const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
       const response = await ai.models.generateContent({
         model: 'gemini-3-flash-preview',
-        contents: `The user wants to know about the Apex Trading Academy course: "${query}". 
+        contents: `The user wants to know about the JBIS Trading Academy course: "${query}". 
         The course covers Market Profile, Orderflow, TPO charts, Volume Profile, and Execution strategies, specifically for Indian and global markets. 
         Answer professionally as a course assistant for Apex Trading Academy. Keep it concise.`,
       });
