@@ -46,7 +46,7 @@ export const Community: React.FC = () => {
             <h2 className="text-red-500 font-bold uppercase tracking-[0.2em] mb-6">The Elite Circle</h2>
             <h3 className="text-4xl md:text-6xl font-black mb-10 leading-[1.1] tracking-tighter">Your Network is Your <span className="text-white/30 italic">Net Worth.</span></h3>
             <p className="text-gray-400 text-xl mb-12 leading-relaxed font-medium">
-              Join the private Apex Discord Hub. A high-signal environment where professionals share setups, data, and conviction 24/7.
+              Join the private JBIS Discord Hub. A high-signal environment where professionals share setups, data, and conviction 24/7.
             </p>
             <div className="grid gap-6">
                <div className="flex items-center gap-6 text-white group cursor-default">
