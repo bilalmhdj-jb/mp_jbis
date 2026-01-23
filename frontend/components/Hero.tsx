@@ -1,4 +1,4 @@
-import React from "react";
+import React,{ useState } from "react";
 import {
   ShieldCheck,
   Headphones,
@@ -10,6 +10,8 @@ import {
 
 export const Hero: React.FC = () => {
   return (
+    const [isPlaying, setIsPlaying] = useState(false);
+
     <section className="relative px-6 pt-20 pb-16 md:pt-32 md:pb-24 max-w-7xl mx-auto overflow-hidden">
       <div className="grid lg:grid-cols-2 gap-6 items-center">
         {/* LEFT */}
@@ -79,10 +81,10 @@ export const Hero: React.FC = () => {
             <div className="relative z-10 w-full max-w-md transform transition-transform duration-500 group-hover:scale-[1.02]">
               <div className="glass-card overflow-hidden rounded-[2rem] border border-white/10 shadow-2xl">
                 <div className="relative h-64 md:h-80 bg-[#0a0c10] overflow-hidden">
-  {!play ? (
+  {!isPlaying ? (
     <button
       type="button"
-      onClick={() => setPlay(true)}
+      onClick={() => setIsPlaying(true)}
       className="relative w-full h-full"
       aria-label="Play video"
     >
@@ -93,7 +95,7 @@ export const Hero: React.FC = () => {
         className="w-full h-full object-cover opacity-40 grayscale group-hover:grayscale-0 transition-all duration-700"
       />
 
-      {/* Play button (will disappear after click) */}
+      {/* Play Button (disappears after click) */}
       <div className="absolute inset-0 flex items-center justify-center">
         <div className="w-20 h-20 rounded-full bg-red-600 flex items-center justify-center shadow-[0_0_30px_rgba(220,38,38,0.4)] group-hover:scale-110 transition-transform duration-300">
           <Play className="w-8 h-8 text-white fill-white ml-1" />
