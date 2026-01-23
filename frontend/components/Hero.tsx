@@ -18,7 +18,7 @@ export const Hero: React.FC = () => {
           </h1>
           
           <p className="text-lg text-gray-400 mb-10 max-w-xl leading-relaxed">
-            Stop chasing retail indicators. Master the auction market theory and trade with institutional precision at Apex Trading Academy. Our roadmap is your direct path to financial independence.
+            Stop chasing retail indicators. Master the auction market theory and trade with institutional precision at JBIS Finacademy. Our roadmap is your direct path to financial independence.
           </p>
           
           <div className="flex flex-wrap gap-4 mb-12">
