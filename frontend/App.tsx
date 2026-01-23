@@ -13,7 +13,7 @@ import { AISearch } from './components/AISearch';
 import { ProblemSolution } from './components/ProblemSolution';
 import { HowItWorks } from './components/HowItWorks';
 import { FAQ } from './components/FAQ';
-import { DashboardPreview } from './components/DashboardPreview';
+
 import { Community } from './components/Community';
 import { Roadmap } from './components/Roadmap';
 
@@ -27,7 +27,7 @@ const App: React.FC = () => {
         <Hero />
         <Partners />
         <ProblemSolution />
-        <DashboardPreview />
+ 
         <Stats />
         <Roadmap />
         <Curriculum />
