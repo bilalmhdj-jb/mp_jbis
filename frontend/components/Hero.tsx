@@ -60,11 +60,14 @@ export const Hero: React.FC = () => {
               <div className="glass-card overflow-hidden rounded-[2rem] border border-white/10 shadow-2xl">
                 {/* Mock Video Thumbnail */}
                 <div className="relative h-64 md:h-80 bg-[#0a0c10] overflow-hidden">
-                   <img 
-                    src="https://www.youtube.com/watch?v=1Q0SP6XYY00&t=1s" 
-                    alt="Marketprofile & orderflow" 
-                    className="w-full h-full object-cover opacity-40 grayscale group-hover:grayscale-0 transition-all duration-700"
-                   />
+                   <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/1Q0SP6XYY00"
+    title="Marketprofile & orderflow"
+    frameBorder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+  />
                    
                    {/* Play Button Overlay */}
                    <div className="absolute inset-0 flex items-center justify-center">
