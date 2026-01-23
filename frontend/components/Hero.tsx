@@ -1,4 +1,4 @@
-import React,{ useState } from "react";
+import React, { useState } from "react";
 import {
   ShieldCheck,
   Headphones,
@@ -9,9 +9,10 @@ import {
 } from "lucide-react";
 
 export const Hero: React.FC = () => {
+  const [isPlaying, setIsPlaying] = useState(false);
+export const Hero: React.FC = () => {
   return (
-    const [isPlaying, setIsPlaying] = useState(false);
-
+    
     <section className="relative px-6 pt-20 pb-16 md:pt-32 md:pb-24 max-w-7xl mx-auto overflow-hidden">
       <div className="grid lg:grid-cols-2 gap-6 items-center">
         {/* LEFT */}
@@ -85,27 +86,35 @@ export const Hero: React.FC = () => {
     <button
       type="button"
       onClick={() => setIsPlaying(true)}
-      className="relative w-full h-full"
-      aria-label="Play video"
+      className="relative w-full h-full"aria-label="Play video"
     >
-      {/* Thumbnail */}
       <img
         src="https://img.youtube.com/vi/1Q0SP6XYY00/maxresdefault.jpg"
         alt="Marketprofile & orderflow"
         className="w-full h-full object-cover opacity-40 grayscale group-hover:grayscale-0 transition-all duration-700"
       />
 
-      {/* Play Button (disappears after click) */}
       <div className="absolute inset-0 flex items-center justify-center">
-        <div className="w-20 h-20 rounded-full bg-red-600 flex items-center justify-center shadow-[0_0_30px_rgba(220,38,38,0.4)] group-hover:scale-110 transition-transform duration-300">
+        <div className="w-20 h-20 rounded-full bg-red-600 flex items-center justify-center shadow-[0_0_30px_rgba(220,38,38,0.4)]">
           <Play className="w-8 h-8 text-white fill-white ml-1" />
         </div>
       </div>
     </button>
   ) : (
     <iframe
-      className="w-full h-full"
-      src="https://www.youtube.com/embed/1Q0SP6XYY00?autoplay=1"
+      className="w-full h-full"src="https://www.youtube.com/embed/1Q0SP6XYY00?autoplay=1&mute=1"
+      title="Marketprofile & orderflow"
+      frameBorder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowFullScreen
+    />
+  )}
+</div>
+
+    </button>
+  ) : (
+    <iframe
+      className="w-full h-full"src="https://www.youtube.com/embed/1Q0SP6XYY00?autoplay=1"
       title="Marketprofile & orderflow"
       frameBorder="0"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
