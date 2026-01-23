@@ -2,7 +2,7 @@ import React from 'react';
 
 export const Navbar: React.FC = () => {
   return (
-    <nav className="sticky top-0 z-50 w-full mx-auto max-w-6xl px-6 py-4 flex items-center justify-between border-b border-white/5 bg-[#050608]/90 backdrop-blur-xl">
+    <nav className="sticky top-0 z-50 w-full px-8 py-6 flex items-center justify-between border-b border-white/5 bg-[#050608]/90 backdrop-blur-xl">
       <a href="#" className="flex items-center group">
         {/* Massive logo scaling for high brand impact */}
         <div className="h-20 md:h-32 flex items-center transition-all duration-500 group-hover:scale-[1.02]">
