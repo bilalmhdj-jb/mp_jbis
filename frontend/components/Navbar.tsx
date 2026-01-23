@@ -8,7 +8,7 @@ export const Navbar: React.FC = () => {
         <div className="h-20 md:h-32 flex items-center transition-all duration-500 group-hover:scale-[1.02]">
           <img 
             src="https://lh3.googleusercontent.com/d/1xPO-UksPLGmyHL0W0LcpWv1s6VE1AhPX" 
-            alt="Apex Trading Academy Logo" 
+            alt="JBIS Trading Academy Logo" 
             className="h-full w-auto object-contain"
             onError={(e) => {
               e.currentTarget.src = "https://api.dicebear.com/7.x/initials/svg?seed=ATA&backgroundColor=dc2626";
@@ -18,9 +18,7 @@ export const Navbar: React.FC = () => {
       </a>
       
       <div className="hidden lg:flex items-center gap-12 text-sm font-bold text-gray-400 uppercase tracking-widest">
-        <a href="#curriculum" className="hover:text-red-500 transition-colors">Curriculum</a>
-        <a href="#mentors" className="hover:text-red-500 transition-colors">Mentorship</a>
-        <a href="#pricing" className="hover:text-red-500 transition-colors">Pricing</a>
+       
       </div>
 
       <button 
