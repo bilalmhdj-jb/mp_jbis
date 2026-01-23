@@ -61,8 +61,8 @@ export const Hero: React.FC = () => {
                 {/* Mock Video Thumbnail */}
                 <div className="relative h-64 md:h-80 bg-[#0a0c10] overflow-hidden">
                    <img 
-                    src="https://images.unsplash.com/photo-1611974717482-480928955627?q=80&w=1200&auto=format&fit=crop" 
-                    alt="Academy Preview" 
+                    src="https://www.youtube.com/watch?v=1Q0SP6XYY00&t=1s" 
+                    alt="Marketprofile & orderflow" 
                     className="w-full h-full object-cover opacity-40 grayscale group-hover:grayscale-0 transition-all duration-700"
                    />
                    
