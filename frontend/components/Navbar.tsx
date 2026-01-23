@@ -22,6 +22,7 @@ export const Navbar: React.FC = () => {
       </div>
 
       <button 
+        onClick={() => window.open("https://wa.me/918943856789", "_blank")}
         className="bg-red-600 hover:bg-red-700 text-white px-10 py-4 rounded-full text-sm font-black uppercase tracking-tighter transition-all hover:scale-105 active:scale-95 shadow-[0_0_30px_rgba(220,38,38,0.3)]"
       >
         Enquire Now
