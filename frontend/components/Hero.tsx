@@ -4,7 +4,7 @@ import { ShieldCheck, Headphones, MousePointer2, Percent, ArrowRight, Play } fro
 export const Hero: React.FC = () => {
   return (
     <section className="relative px-6 pt-20 pb-16 md:pt-32 md:pb-24 max-w-7xl mx-auto overflow-hidden">
-      <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="grid lg:grid-cols-2 gap-6 items-center">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-6 animate-pulse">
             <Percent className="w-4 h-4 text-red-400" />
