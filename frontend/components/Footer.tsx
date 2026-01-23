@@ -27,9 +27,7 @@ export const Footer: React.FC = () => {
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-12 text-xs font-bold text-gray-500 uppercase tracking-[0.2em]">
             <div className="space-y-6">
               <p className="text-white mb-4">Academy</p>
-              <a href="#curriculum" className="block hover:text-red-500 transition-colors">Curriculum</a>
-              <a href="#mentors" className="block hover:text-red-500 transition-colors">Mentors</a>
-              <a href="#pricing" className="block hover:text-red-500 transition-colors">Pricing</a>
+            
             </div>
             <div className="space-y-6">
               <p className="text-white mb-4">Legal</p>
@@ -49,7 +47,7 @@ export const Footer: React.FC = () => {
         </div>
         
         <div className="flex flex-col md:flex-row justify-between items-center gap-8 pt-12 border-t border-white/5 text-[10px] uppercase tracking-widest text-gray-600 font-bold">
-          <p>© Apex Trading Academy 2026. Empowering Institutional Minds.</p>
+          <p>© JBIS Trading Academy 2026. Empowering Institutional Minds.</p>
           <div className="flex gap-8">
             <span>Powered by Quantower</span>
             <span>Secured by Razorpay</span>
