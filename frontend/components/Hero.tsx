@@ -79,22 +79,39 @@ export const Hero: React.FC = () => {
             <div className="relative z-10 w-full max-w-md transform transition-transform duration-500 group-hover:scale-[1.02]">
               <div className="glass-card overflow-hidden rounded-[2rem] border border-white/10 shadow-2xl">
                 <div className="relative h-64 md:h-80 bg-[#0a0c10] overflow-hidden">
-                  <iframe
-                    className="w-full h-full"
-                    src="https://www.youtube.com/embed/1Q0SP6XYY00"
-                    title="Marketprofile & orderflow"
-                    frameBorder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowFullScreen
-                  />
+  {!play ? (
+    <button
+      type="button"
+      onClick={() => setPlay(true)}
+      className="relative w-full h-full"
+      aria-label="Play video"
+    >
+      {/* Thumbnail */}
+      <img
+        src="https://img.youtube.com/vi/1Q0SP6XYY00/maxresdefault.jpg"
+        alt="Marketprofile & orderflow"
+        className="w-full h-full object-cover opacity-40 grayscale group-hover:grayscale-0 transition-all duration-700"
+      />
 
-                  {/* Don’t block iframe clicks */}
-                  <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                    <div className="w-20 h-20 rounded-full bg-red-600 flex items-center justify-center shadow-[0_0_30px_rgba(220,38,38,0.4)] group-hover:scale-110 transition-transform duration-300">
-                      <Play className="w-8 h-8 text-white fill-white ml-1" />
-                    </div>
-                  </div>
-                </div>
+      {/* Play button (will disappear after click) */}
+      <div className="absolute inset-0 flex items-center justify-center">
+        <div className="w-20 h-20 rounded-full bg-red-600 flex items-center justify-center shadow-[0_0_30px_rgba(220,38,38,0.4)] group-hover:scale-110 transition-transform duration-300">
+          <Play className="w-8 h-8 text-white fill-white ml-1" />
+        </div>
+      </div>
+    </button>
+  ) : (
+    <iframe
+      className="w-full h-full"
+      src="https://www.youtube.com/embed/1Q0SP6XYY00?autoplay=1"
+      title="Marketprofile & orderflow"
+      frameBorder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowFullScreen
+    />
+  )}
+</div>
+
 
                 <div className="p-6 bg-white/[0.02]">
                   <div className="flex justify-end items-center">
