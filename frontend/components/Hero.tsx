@@ -70,12 +70,12 @@ export const Hero: React.FC = () => {
   />
                    
                    {/* Play Button Overlay */}
-                   <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="w-20 h-20 rounded-full bg-red-600 flex items-center justify-center shadow-[0_0_30px_rgba(220,38,38,0.4)] group-hover:scale-110 transition-transform duration-300">
-                         <Play className="w-8 h-8 text-white fill-white ml-1" />
-                      </div>
-                   </div>
-                </div>
+<div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+  <div className="w-20 h-20 rounded-full bg-red-600 flex items-center justify-center shadow-[0_0_30px_rgba(220,38,38,0.4)] group-hover:scale-110 transition-transform duration-300">
+    <Play className="w-8 h-8 text-white fill-white ml-1" />
+  </div>
+</div>
+
                 
                 {/* Content info */}
                 <div className="p-6 bg-white/[0.02]">
