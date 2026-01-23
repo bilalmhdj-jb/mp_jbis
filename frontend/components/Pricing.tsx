@@ -3,14 +3,14 @@ import { Check, Star } from 'lucide-react';
 
 const singlePlan = {
   name: 'Full Mastery Program',
-  price: '₹39,999',
+  price: 'Call Us Now',
   oldPrice: '₹54,999',
   value: 'The complete professional path to institutional-grade trading mastery in the Indian markets.',
   features: [
     '1 year access to all 7 Core Modules',
     'Advanced Footprint & Orderflow strategies',
     'Weekly Live Nifty & BankNifty Analysis',
-    'Private Apex Mentorship Discord access',
+    'Private JBIS Mentorship Discord access',
     'Institutional Chart Templates (Quantower)',
     'Direct 1:1 Support from our Lead Strategists'
   ],
