@@ -20,7 +20,7 @@ export const AISearch: React.FC = () => {
         model: 'gemini-3-flash-preview',
         contents: `The user wants to know about the JBIS Trading Academy course: "${query}". 
         The course covers Market Profile, Orderflow, TPO charts, Volume Profile, and Execution strategies, specifically for Indian and global markets. 
-        Answer professionally as a course assistant for Apex Trading Academy. Keep it concise.`,
+        Answer professionally as a course assistant for JBIS Trading Academy. Keep it concise.`,
       });
       setAnswer(response.text || "I couldn't find a specific answer, but our support team is available 24/7.");
     } catch (error) {
@@ -36,7 +36,7 @@ export const AISearch: React.FC = () => {
         <div className="absolute top-0 right-0 w-64 h-64 bg-red-500/10 blur-[100px] -z-10" />
         
         <h2 className="text-3xl font-bold mb-2 text-center">Have questions?</h2>
-        <p className="text-gray-400 text-center mb-8">Ask our Apex Trading AI about the curriculum or concepts.</p>
+        <p className="text-gray-400 text-center mb-8">Ask our JBIS Trading AI about the curriculum or concepts.</p>
         
         <form onSubmit={handleSearch} className="relative mb-6">
           <input 
